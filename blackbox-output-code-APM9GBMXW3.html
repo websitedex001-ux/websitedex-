@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tasty Treat Cafe Cum Restro | 4.1 ⭐ (191 Reviews) | Best Cafe & Restaurant in Bangaon, West Bengal. Chicken Rolls, Momo, Biryani, Tea, Coffee & More. ₹1-200 per person.">
+    <meta name="keywords" content="Tasty Treat Cafe, Bangaon restaurant, chicken roll, momo, biryani, cafe Bangaon, West Bengal">
+    <title>Tasty Treat Cafe Cum Restro | Bangaon | 4.1⭐ (191 Reviews)</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #ffcc02 100%);
+            --secondary-gradient: linear-gradient(135deg, #ff4757 0%, #ff3838 50%, #ff6b6b 100%);
+            --accent-gradient: linear-gradient(135deg, #00d2d3 0%, #54a0ff 100%);
+            --dark-bg: #1a1a2e;
+            --dark-card: rgba(255, 255, 255, 0.08);
+            --dark-text: #ffffff;
+            --dark-text-secondary: #d1d5db;
+            --light-bg: #fef3c7;
+            --light-card: rgba(255, 255, 255, 0.95);
+            --light-text: #1f2937;
+            --light-text-secondary: #6b7280;
+            --glass-bg: rgba(255, 255, 255, 0.12);
+            --glass-border: rgba(255, 255, 255, 0.25);
+            --shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            --shadow-hover: 0 30px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        [data-theme="light"] {
+            --dark-bg: var(--light-bg);
+            --dark-card: var(--light-card);
+            --dark-text: var(--light-text);
+            --dark-text-secondary: var(--light-text-secondary);
+            --glass-bg: rgba(0, 0, 0, 0.08);
+            --glass-border: rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background: var(--dark-bg);
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1rem 5%;
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            transition: all 0.4s ease;
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #ff6b35;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .theme-toggle, .call-btn, .order-btn {
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.4s ease;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .theme-toggle {
+            background: var(--glass-bg);
+            color: var(--dark-text);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+        }
+
+        .call-btn {
+            background: #25D366;
+            color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .order-btn {
+            background: var(--primary-gradient);
+            color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .call-btn:hover, .order-btn:hover, .theme-toggle:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        linear-gradient(135deg, #ff6b35, #f7931e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="75" cy="75" r="1.5" fill="%23ffffff" opacity="0.15"/><circle cx="50" cy="10" r="0.8" fill="%23ffffff" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            animation: float 20s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 2rem;
+            z-index: 2;
+            position: relative;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .hero h1 {
+            font-size: clamp(3.5rem, 8vw, 6rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: rgba(255,255,255,0.95);
+        }
+
+        .price-range {
+            font-size: 1.3rem;
+            color: #ffcc02;
+            font-weight: 600;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Sections */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        section {
+            padding: 120px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 4rem;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Menu Section */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .menu-category {
+            background: var(--dark-card);
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 2.5rem;
+            border: 1px solid var(--glass-border);
+            transition: all 0.4s ease;
+        }
+
+        .menu-category:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .menu-item:hover {
+            padding-left: 1rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-name {
+            font-weight: 500;
+        }
+
+        .item-price {
+            font-weight: 700;
+            color: var(--primary-gradient);
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            height: 250px;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .gallery-item:nth-child(1) { background: linear-gradient(45deg, #ff6b35, #f7931e); }
+        .gallery-item:nth-child(2) { background: linear-gradient(45deg, #ff4757, #ff6b6b); }
+        .gallery-item:nth-child(3) { background: linear-gradient(45deg, #00d2d3, #54a0ff); }
+        .gallery-item:nth-child(4) { background: linear-gradient(45deg, #ff9a9e, #fecfef); }
+        .gallery-item:nth-child(5) { background: linear-gradient(45deg, #a8edea, #fed6e3); }
+        .gallery-item:nth-child(6) { background: linear-gradient(45deg, #ffecd2, #fcb69f); }
+        .gallery-item:nth-child(7) { background: linear-gradient(45deg, #ff9a8b, #fec171); }
+        .gallery-item:nth-child(8) { background: linear-gradient(45deg, #a1c4fd, #c2e9fb); }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            color: white;
+            padding: 2rem 1.5rem 2rem;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        /* Reviews */
+        .reviews-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .review-card {
+            background: var(--dark-card);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(15px);
+        }
+
+        .stars {
+            color: #ffcc02;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: var(--dark-card);
+            padding: 3rem;
+            border-radius: 24px;
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(20px);
+            text-align: center;
+        }
+
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-gradient);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1.5rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .phone-link {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-gradient);
+            display: block;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--primary-gradient);
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .cta-content h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(0,0,0,0.8);
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            background: var(--glass-bg);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-text);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--primary-gradient);
+            transform: translateY(-5px);
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .action-buttons {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body data-theme="dark">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Tasty Treat</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="action-buttons">
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="tel:09733684424" class="call-btn">
+                    <i class="fas fa-phone"></i> Call
+                </a>
+                <a href="#order" class="order-btn">
+                    <i class="fas fa-shopping-cart"></i> Order
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <div class="rating-badge">
+                <i class="fas fa-star"></i>
+                4.1 ⭐ (191 Reviews)
+            </div>
+            <h1>Tasty Treat<br>Cafe Cum Restro</h1>
+            <p class="hero-subtitle">Good service & positive vibes</p>
+            <div class="price-range">₹1–200 per person</div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="container">
+        <h2 class="section-title fade-in">Menu Highlights</h2>
+        <div class="menu-grid">
+            <div class="menu-category fade-in">
+                <h3 class="category-title">Starters & Snacks</h3>
+                <div class="menu-item">
+                    <span class="item-name">Chicken Lollipop</span>
+                    <span class="item-price">₹120</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Chicken Popcorn</span>
+                    <span class="item-price">₹110</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Fish Cutlet</span>
+                    <span class="item-price">₹90</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Fish Pakora</span>
+                    <span class="item-price">₹100</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Chicken Steam Momo</span>
+                    <span class="item-price">₹85</span>
+                </div>
+            </div>
+            
+            <div class="menu-category fade-in">
+                <h3 class="category-title">Main Course</h3>
+                <div class="menu-item">
+                    <span class="item-name">Chicken Roll</span>
+                    <span class="item-price">₹70</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Chicken Ball</span>
+                    <span class="item-price">₹95</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Egg Hakka Noodles</span>
+                    <span class="item-price">₹80</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Briyani and Chap</span>
+                    <span class="item-price">₹150</span>
+                </div>
+            </div>
+            
+            <div class="menu-category fade-in">
+                <h3 class="category-title">Beverages</h3>
+                <div class="menu-item">
+                    <span class="item-name">Tea</span>
+                    <span class="item-price">₹20</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Coffee</span>
+                    <span class="item-price">₹35</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Cold Drinks</span>
+                    <span class="item-price">₹40</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="container">
+        <h2 class="section-title fade-in">Food Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Chicken Lollipop</h4>
+                    <p>Crispy & Spicy</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Chicken Steam Momo</h4>
+                    <p>Juicy & Soft</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Chicken Roll</h4>
+                    <p>Street Style</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Fish Pakora</h4>
+                    <p>Crispy Fresh</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Chicken Popcorn</h4>
+                    <p>Crunchy Bites</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Biryani</h4>
+                    <p>Spicy Aromatic</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Tea & Coffee</h4>
+                    <p>Hot Refreshing</p>
+                </div>
+            </div>
+            <div class="gallery-item fade-in">
+                <div class="gallery-overlay">
+                    <h4>Egg Hakka Noodles</h4>
+                    <p>Chinese Special</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="container">
+        <h2 class="section-title fade-in">Customer Love</h2>
+        <div class="reviews-container">
+            <div class="review-card fade-in">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <h4>"Good service & positive vibes"</h4>
+                <p style="color: var(--dark-text-secondary);">Best place for quick bites and hangout!</p>
+                <div style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--dark-text-secondary);">
+                    191 Reviews • 4.1 ⭐ Average
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+        <h2 class="section-title fade-in">Visit Us</h2>
+        <div class="contact-grid">
+            <div class="contact-card fade-in">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Our Location</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">2RHC+582, Bangaon,<br>West Bengal 743235</p>
+                <div style="background: var(--glass-bg); padding: 1rem; border-radius: 12px;">
+                    <i class="fas fa-clock"></i> Open until 11 PM<br>
+                    <i class="fas fa-utensils"></i> Reservations Required<br>
+                    <i class="fas fa-chair"></i> Outdoor Seating<br>
+                    <i class="fas fa-child"></i> Kids Menu Available
+                </div>
+            </div>
+            <div class="contact-card fade-in">
+                <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <h3>Call & Order</h3>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">Ready to order? Give us a call!</p>
+                <a href="tel:09733684424" class="phone-link">097336 84424</a>
+                <p style="margin-top: 1.5rem; color: var(--dark-text-secondary);">₹1–200 per person<br>Reported by 27 people</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2>Craving Something Tasty?</h2>
+                <p style="font-size: 1.3rem; margin-bottom: 2rem; color: rgba(255,255,255,0.9);">Call now or visit us!</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="tel:09733684424" class="btn" style="background: rgba(255,255,255,0.95); color: #1a1a2e; padding: 1.2rem 3rem; font-size: 1.2rem;">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="#menu" class="btn" style="background: transparent; border: 2px solid white; color: white; padding: 1.2rem 3rem; font-size: 1.2rem;">
+                        <i class="fas fa-utensils"></i> View Menu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-google"></i></a>
+            </div>
+            <p style="color: var(--dark-text-secondary); margin-bottom: 1rem;">
+                © 2024 Tasty Treat Cafe Cum Restro | 2RHC+582, Bangaon, West Bengal 743235
+            </p>
+            <p style="color: var(--dark-text-secondary); font-size: 0.9rem;">
+                Open until 11 PM | 4.1 ⭐ (191 Reviews) | Reservations Required
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Toggle
+        function toggleTheme() {
+            const body = document.body;
+            const icon = document.querySelector('.theme-toggle i');
+            const isDark = body.getAttribute('data-theme') === 'dark';
+            
+            body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+            icon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+            localStorage.setItem('theme', isDark ? 'light' : 'dark');
+        }
+
+        // Load theme
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.body.setAttribute('data-theme', savedTheme);
+        document.querySelector('.theme-toggle i').className = savedTheme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').style.background = 
+                window.scrollY > 50 ? 'rgba(26, 26, 46, 0.98)' : 'rgba(26, 26, 46, 0.95)';
+        });
+    </script>
+</body>
+</html>
